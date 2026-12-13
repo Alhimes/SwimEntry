@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>ru</string>
+  <key>CFBundleDisplayName</key><string>SwimEntry</string>
+  <key>CFBundleExecutable</key><string>SwimEntry</string>
+  <key>CFBundleIdentifier</key><string>app.swimentry.mac</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>SwimEntry</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.1</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>LSMinimumSystemVersion</key><string>10.15</string>
+  <key>LSMinimumSystemVersionByArchitecture</key>
+  <dict>
+    <key>arm64</key><string>11.0</string>
+    <key>x86_64</key><string>10.15</string>
+  </dict>
+  <key>LSApplicationCategoryType</key><string>public.app-category.sports</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>LENEX</string>
+      <key>CFBundleTypeRole</key><string>Editor</string>
+      <key>LSHandlerRank</key><string>Alternate</string>
+      <key>LSItemContentTypes</key><array><string>net.swimrankings.lenex-lxf</string><string>net.swimrankings.lenex-lef</string></array>
+    </dict>
+  </array>
+  <key>UTImportedTypeDeclarations</key>
+  <array>
+    <dict>
+      <key>UTTypeIdentifier</key><string>net.swimrankings.lenex-lxf</string>
+      <key>UTTypeDescription</key><string>LENEX Archive</string>
+      <key>UTTypeConformsTo</key><array><string>public.zip-archive</string></array>
+      <key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>lxf</string></array></dict>
+    </dict>
+    <dict>
+      <key>UTTypeIdentifier</key><string>net.swimrankings.lenex-lef</string>
+      <key>UTTypeDescription</key><string>LENEX XML</string>
+      <key>UTTypeConformsTo</key><array><string>public.xml</string></array>
+      <key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>lef</string></array></dict>
+    </dict>
+  </array>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LENEX version="3.0" created="2026-01-10T12:00:00">
+  <CONSTRUCTOR name="SwimEntry" version="1.0"><CONTACT name="SwimEntry"/></CONSTRUCTOR>
+  <MEETS>
+    <MEET name="Учебный кубок по плаванию" city="Москва" nation="RUS" course="SCM" deadline="2026-10-12" maxentriesathlete="4">
+      <AGEDATE type="YEAR" value="2026-10-17"/>
+      <SESSIONS>
+        <SESSION number="1" date="2026-10-17" daytime="09:30" name="Утренняя сессия">
+          <EVENTS>
+            <EVENT eventid="101" number="1" gender="F" round="TIM" daytime="09:30">
+              <SWIMSTYLE distance="50" relaycount="1" stroke="FREE"/>
+              <AGEGROUPS><AGEGROUP agegroupid="11" agemin="12" agemax="14" name="12–14 лет"/><AGEGROUP agegroupid="12" agemin="15" agemax="17" name="15–17 лет"/></AGEGROUPS>
+            </EVENT>
+            <EVENT eventid="102" number="2" gender="M" round="TIM" daytime="09:43"><SWIMSTYLE distance="50" relaycount="1" stroke="FREE"/></EVENT>
+            <EVENT eventid="103" number="3" gender="F" round="TIM" daytime="10:00"><SWIMSTYLE distance="100" relaycount="1" stroke="BACK"/></EVENT>
+            <EVENT eventid="104" number="4" gender="M" round="TIM" daytime="10:25"><SWIMSTYLE distance="100" relaycount="1" stroke="BACK"/></EVENT>
+            <EVENT eventid="105" number="5" gender="X" round="TIM" daytime="11:00"><SWIMSTYLE distance="50" relaycount="4" stroke="FREE"/></EVENT>
+          </EVENTS>
+        </SESSION>
+        <SESSION number="2" date="2026-10-17" daytime="15:00" name="Дневная сессия">
+          <EVENTS>
+            <EVENT eventid="106" number="6" gender="F" round="TIM"><SWIMSTYLE distance="200" relaycount="1" stroke="MEDLEY"/></EVENT>
+            <EVENT eventid="107" number="7" gender="M" round="TIM"><SWIMSTYLE distance="200" relaycount="1" stroke="MEDLEY"/></EVENT>
+            <EVENT eventid="108" number="8" gender="F" round="TIM"><SWIMSTYLE distance="50" relaycount="4" stroke="MEDLEY"/></EVENT>
+          </EVENTS>
+        </SESSION>
+      </SESSIONS>
+      <CLUBS>
+        <CLUB name="Клуб «Волна»" shortname="Волна" nation="RUS">
+          <ATHLETES>
+            <ATHLETE athleteid="1" lastname="Соколова" firstname="Анна" birthdate="2012-04-08" gender="F" level="II">
+              <ENTRIES><ENTRY eventid="101" entrytime="00:00:30.42" entrycourse="SCM" agegroupid="11"/></ENTRIES>
+            </ATHLETE>
+            <ATHLETE athleteid="2" lastname="Крылов" firstname="Максим" birthdate="2011-07-14" gender="M" level="II"/>
+            <ATHLETE athleteid="3" lastname="Ильина" firstname="Мария" birthdate="2011-11-03" gender="F"/>
+            <ATHLETE athleteid="4" lastname="Романов" firstname="Даниил" birthdate="2012-03-26" gender="M"/>
+          </ATHLETES>
+        </CLUB>
+      </CLUBS>
+    </MEET>
+  </MEETS>
+</LENEX>
